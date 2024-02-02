@@ -22,6 +22,7 @@
 ***
 
 ### 03 Use Case
+[Use Case](https://github.com/moayoeats/moayoeats/wiki/Use-Case)
 
 ***
 
