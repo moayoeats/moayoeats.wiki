@@ -1,4 +1,5 @@
-User
+### User
+---
 
 - User는 회원가입, 로그인을 할 수 있다.
     - 회원가입을 위해 email, password, nickname를 입력해야 한다.
@@ -19,7 +20,8 @@ User
 - User는 참가한 Post가 수령완료가 된 후 거래 상대자에게 리뷰를 남길 수 있다.
     - 마이페이지에 들어가서 과거 주문기록을 클릭하여 리뷰를 남길 수 있다.
 
-Host
+### Host
+---
 
 - Host는 들어온 참가 신청을 조회할 수 있다.
 - Host는 참가 신청을 수락 및 거절을 할 수 있다.
@@ -35,7 +37,8 @@ Host
 - Host는 알림을 받을 수 있다.
     - Participant가 참가 신청을 했을 때, 메뉴 추가 및 삭제할 때, 금액이 목표 금액 이상, 미만일 때
 
-Participant
+### Participant
+---
 
 - Participant는 메뉴 수정을 할 수 있다.
 - Participant는 모집에서 나가기를 할 수 있다.
