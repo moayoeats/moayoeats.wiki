@@ -1,6 +1,6 @@
 ### User
 
-***
+#
 
 - User는 회원가입, 로그인을 할 수 있다.
     - 회원가입을 위해 email, password, nickname를 입력해야 한다.
@@ -23,7 +23,7 @@
 
 ### Host
 
-***
+#
 
 - Host는 들어온 참가 신청을 조회할 수 있다.
 - Host는 참가 신청을 수락 및 거절을 할 수 있다.
@@ -41,7 +41,7 @@
 
 ### Participant
 
-***
+#
 
 - Participant는 메뉴 수정을 할 수 있다.
 - Participant는 모집에서 나가기를 할 수 있다.
