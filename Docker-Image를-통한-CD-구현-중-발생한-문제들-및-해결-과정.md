@@ -102,9 +102,9 @@
     
   ```yaml
   on:
-  	pull-request:
-    		branches: 
-    			- dev
+    pull-request:
+      branches: 
+    	- dev
   ```
     
   `pull-request`를 `dev`에 올릴 시에 배포하는게 초기 목표여서, 초기에 `push`에서 위와 같이 `pull-request`로 변경했지만 원하는 데로 작동하지 않음.
