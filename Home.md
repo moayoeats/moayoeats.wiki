@@ -17,7 +17,7 @@
 ***
 
 ### 02 사용자 매뉴얼
-[사용자 매뉴얼](https://github.com/moayoeats/moayoeats/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90-%EB%A7%A4%EB%89%B4%EC%96%BC)
+[사용자 매뉴얼 바로가기](https://github.com/moayoeats/moayoeats/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90-%EB%A7%A4%EB%89%B4%EC%96%BC)
 
 ***
 
