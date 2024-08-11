@@ -50,3 +50,5 @@
 
 ***
 ### 06 ✨성능 개선
+- [Spatial Index로 성능 개선]
+(https://github.com/moayoeats/moayoeats/wiki/%EC%84%B1%EB%8A%A5-%EA%B0%9C%EC%84%A0-%7C-Spatial-Index-%EC%A0%81%EC%9A%A9%ED%95%B4%EC%84%9C-%EC%A1%B0%ED%9A%8C-%EC%84%B1%EB%8A%A5-58.28%25-%EA%B0%9C%EC%84%A0)
