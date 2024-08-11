@@ -8,7 +8,7 @@ https://www.baeldung.com/hibernate-spatial
 
 나에게 필요한 것은 특정한 좌표들을 비교하는 일이니까 Point를 선택해서 썼다
 
-→
+
 
 우선 관련된 설정을 해준다
 
